@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Asbury UMC Anniversary Souvenir Book Ads</title>
+
+    <link rel="stylesheet" href="styles.css" />
+  
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="header-top">
+      <div class="logo-wrap">
+        <a href="https://www.asburyumcdc.org/">
+          <img src="images/asbury-logo.png" alt="Asbury United Methodist Church Logo" />
+        </a>
+      </div>
+
+      <!-- Buttons kept for later, hidden for now -->
+      <div class="header-actions disabled-actions">
+        <a href="#" class="header-button" aria-disabled="true">Give</a>
+        <a href="#" class="header-button" aria-disabled="true">Live Stream</a>
+      </div>
+    </div>
+
+    <nav class="site-nav" aria-label="Anniversary page navigation">
+      <a href="https://www.asburyumcdc.org/">Home</a>
+      <a href="index.html" class="active-page">Anniversary Ads</a>
+      <a href="ad-options.html">Ad Options</a>
+      <a href="instructions.html">Instructions</a>
+      <a href="submit-ad.html">Submit Ad</a>
+      <a href="questions.html">Questions</a>
+    </nav>
+  </header>
+
+  <main class="page-wrap">
+
+    <section class="hero">
+      <h1>Asbury United Methodist Church Anniversary Celebration</h1>
+      <h2>Souvenir Book Advertisements, Tributes, and Congratulatory Messages</h2>
+      <div class="event-date">[Insert Anniversary Date]</div>
+
+      <p class="draft-note">
+      Draft page for review. Final payment form and upload process will be added after ad pricing, deadline, and payment processor are confirmed.
+      </p>
+    </section>
+
+    <div class="content">
+
+      <section class="intro">
+        <p>
+          This is a meaningful milestone in the life of Asbury United Methodist Church.
+          As we celebrate this special anniversary, we invite members, families, friends,
+          ministries, businesses, and community partners to support the celebration by
+          purchasing an advertisement, tribute, or congratulatory message in the Anniversary
+          Souvenir Book.
+        </p>
+
+        <p>
+          Your ad may be used to celebrate Asbury, honor a loved one, recognize a ministry,
+          promote your business, share an inspirational message, or congratulate the church
+          on this historic occasion.
+        </p>
+
+        <div class="deadline-box">
+          Last day to submit your ad: [Insert Deadline].
+        </div>
+
+        <div class="cta-center">
+          <a href="submit-ad.html" class="primary-button">Purchase Your Ad Here</a>
+        </div>
+      </section>
+
+      <section class="section">
+        <h3>How to Participate</h3>
+
+        <p>
+          Please review the ad options and artwork instructions before submitting your information.
+          Once the final form is connected, you will be able to select your ad package, enter your
+          message, upload your photo, logo, or artwork, and submit payment online.
+        </p>
+
+        <div class="info-grid">
+          <div class="info-box">
+            <h4>Review Ad Options</h4>
+            <p>
+              View available souvenir book ad packages, tribute options, and draft pricing placeholders.
+            </p>
+            <p>
+              <a href="ad-options.html">View Ad Options</a>
+            </p>
+          </div>
+
+          <div class="info-box">
+            <h4>Prepare Your Artwork</h4>
+            <p>
+              Review file upload instructions before submitting your ad, photo, logo, or completed artwork.
+            </p>
+            <p>
+              <a href="instructions.html">View Instructions</a>
+            </p>
+          </div>
+
+          <div class="info-box">
+            <h4>Submit Your Ad</h4>
+            <p>
+              Complete the online form, upload your file, and submit payment once the final form is connected.
+            </p>
+            <p>
+              <a href="submit-ad.html">Submit Ad</a>
+            </p>
+          </div>
+
+          <div class="info-box">
+            <h4>Questions</h4>
+            <p>
+              Find answers to common questions and view committee contact information.
+            </p>
+            <p>
+              <a href="questions.html">View Questions</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Asbury United Methodist Church</p>
+    <p>926 11th St NW, Washington, DC 20001 | 202.628.0009</p>
+    <p>Our doors are always open to all</p>
+    <p class="footer-small">
+      © <span id="year"></span> Asbury United Methodist Church. All Rights Reserved.
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
