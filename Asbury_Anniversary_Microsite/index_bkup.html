@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Asbury UMC Anniversary Souvenir Book Ads</title>
+
+  <style>
+    :root {
+      --asbury-purple: #532380;
+      --asbury-navy: #08245c;
+      --asbury-gold: #d6a500;
+      --light-gray: #eeeeee;
+      --mid-gray: #dddddd;
+      --dark-text: #222222;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--dark-text);
+      background: #f7f7f7;
+      line-height: 1.5;
+    }
+
+    a {
+      color: var(--asbury-purple);
+    }
+
+    .site-header {
+      background: var(--white);
+      border-top: 0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+
+    .header-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 42px 20px 32px;
+      text-align: center;
+    }
+
+    .header-top {
+      width: 100%;
+      margin: 0;
+      padding: 20px 44px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo-wrap {
+      text-align: left;
+    }
+
+    .logo-wrap img {
+      width: 390px;
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .site-tagline {
+      margin: 10px 0 0;
+      font-size: 16px;
+      color: #555555;
+      font-style: italic;
+    }
+
+    .header-actions {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .disabled-actions {
+      display: none !important;
+    }
+
+    .header-button {
+      display: inline-block;
+      background: var(--asbury-purple);
+      color: #ffffff !important;
+      padding: 14px 32px;
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .header-button:hover {
+      background: var(--asbury-navy);
+      color: #ffffff !important;
+    }
+
+    .site-nav {
+      width: 100%;
+      background: #ffffff;
+      border-top: 1px solid #e5e5e5;
+      border-bottom: 3px solid var(--asbury-purple);
+      text-align: center;
+      padding: 20px 10px;
+    }
+
+    .site-nav a {
+      color: #111111;
+      text-decoration: none;
+      margin: 0 30px;
+      font-weight: 600;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 6px;
+    }
+
+    .site-nav a:hover {
+      color: var(--asbury-purple);
+    }
+
+    .page-wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      background: var(--white);
+      min-height: 700px;
+    }
+
+    .hero {
+      background: var(--light-gray);
+      text-align: center;
+      padding: 46px 24px 40px;
+      border-bottom: 1px solid var(--mid-gray);
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: 34px;
+      line-height: 1.2;
+      color: var(--asbury-purple);
+      font-weight: 700;
+    }
+
+    .hero h2 {
+      margin: 0;
+      font-size: 22px;
+      line-height: 1.35;
+      color: #333333;
+      font-weight: 600;
+    }
+
+    .event-date {
+      margin-top: 14px;
+      font-size: 18px;
+      font-weight: 700;
+      color: #000000;
+    }
+
+    .content {
+      padding: 36px 34px 50px;
+    }
+
+    .intro {
+      font-size: 17px;
+      line-height: 1.7;
+      margin-bottom: 28px;
+    }
+
+    .intro p {
+      margin: 0 0 18px;
+    }
+
+    .deadline-box {
+      background: #fff7d6;
+      border-left: 7px solid var(--asbury-gold);
+      padding: 18px 20px;
+      margin: 26px 0;
+      font-size: 17px;
+      font-weight: 700;
+    }
+
+    .cta-center {
+      text-align: center;
+      margin: 32px 0 20px;
+    }
+
+    .primary-button {
+      display: inline-block;
+      background: var(--asbury-navy);
+      color: var(--white) !important;
+      padding: 15px 28px;
+      text-decoration: none;
+      border-radius: 2px;
+      text-transform: uppercase;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 0.4px;
+    }
+
+    .primary-button:hover {
+      background: var(--asbury-purple);
+    }
+
+    .section {
+      border-top: 1px solid #e5e5e5;
+      padding: 34px 0;
+    }
+
+    .section h3 {
+      margin: 0 0 20px;
+      font-size: 25px;
+      color: var(--asbury-purple);
+      font-weight: 700;
+    }
+
+    .section p {
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .packages {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 22px;
+    }
+
+    .package-card {
+      background: var(--white);
+      border: 1px solid #d7d7d7;
+      padding: 22px 20px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    }
+
+    .package-card h4 {
+      margin: 0 0 8px;
+      color: var(--asbury-purple);
+      font-size: 20px;
+    }
+
+    .package-price {
+      font-size: 28px;
+      font-weight: 700;
+      color: #000000;
+      margin: 8px 0 12px;
+    }
+
+    .package-card p {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .upload-list {
+      margin: 10px 0 0 22px;
+      padding: 0;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .info-box {
+      background: #f4f4f4;
+      border: 1px solid #dddddd;
+      padding: 20px;
+    }
+
+    .info-box h4 {
+      margin-top: 0;
+      color: var(--asbury-purple);
+      font-size: 19px;
+    }
+
+    .form-section {
+      background: #f4f4f4;
+      border: 1px solid #dddddd;
+      padding: 26px;
+      margin-top: 18px;
+    }
+
+    .form-placeholder {
+      background: var(--white);
+      border: 2px dashed #999999;
+      padding: 24px;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .form-placeholder strong {
+      color: var(--asbury-purple);
+    }
+
+    .site-footer {
+      background: #222222;
+      color: var(--white);
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 14px;
+    }
+
+    .site-footer p {
+      margin: 6px 0;
+    }
+
+    .footer-small {
+      color: #cccccc;
+      font-size: 13px;
+    }
+
+    @media screen and (max-width: 900px) {
+      .packages {
+        grid-template-columns: 1fr;
+      }
+
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 28px;
+      }
+
+      .hero h2 {
+        font-size: 19px;
+      }
+
+      .content {
+        padding: 30px 22px 44px;
+      }
+
+      .site-nav a {
+        display: block;
+        margin: 8px 0;
+      }
+
+      .header-top {
+        padding: 20px;
+        display: block;
+        text-align: center;
+      }
+
+      .logo-wrap {
+        text-align: center;
+      }
+
+      .logo-wrap img {
+        width: 320px;
+        margin: 0 auto;
+      }
+
+      .header-actions {
+        justify-content: center;
+        margin-top: 18px;
+        flex-wrap: wrap;
+      }
+
+      .header-button {
+        padding: 12px 22px;
+        letter-spacing: 3px;
+      }
+
+      .site-nav a {
+        display: block;
+        margin: 12px 0;
+        letter-spacing: 4px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="header-top">
+      <div class="logo-wrap">
+        <a href="https://www.asburyumcdc.org/">
+          <img src="images/asbury-logo.png" alt="Asbury United Methodist Church Logo" />
+        </a>
+      </div>
+
+      <!-- Buttons kept for later, hidden for now -->
+      <div class="header-actions disabled-actions">
+        <a href="#" class="header-button" aria-disabled="true">Give</a>
+        <a href="#" class="header-button" aria-disabled="true">Live Stream</a>
+      </div>
+    </div>
+
+    <nav class="site-nav" aria-label="Anniversary page navigation">
+      <a href="https://www.asburyumcdc.org/">Home</a>
+      <a href="#ad-options">Ad Options</a>
+      <a href="#instructions">Instructions</a>
+      <a href="#submit-ad">Submit Ad</a>
+      <a href="#questions">Questions</a>
+    </nav>
+  </header>
+
+  <main class="page-wrap">
+
+    <section class="hero">
+      <h1>Asbury United Methodist Church Anniversary Celebration</h1>
+      <h2>Souvenir Book Advertisements, Tributes, and Congratulatory Messages</h2>
+      <div class="event-date">[Insert Anniversary Date]</div>
+
+      <p class="draft-note">
+      Draft page for review. Final payment form and upload process will be added after ad pricing, deadline, and payment processor are confirmed.
+      </p>
+    </section>
+
+    <div class="content">
+
+      <section class="intro">
+        <p>
+          This is a meaningful milestone in the life of Asbury United Methodist Church.
+          As we celebrate this special anniversary, we invite members, families, friends,
+          ministries, businesses, and community partners to be part of the celebration by
+          purchasing an advertisement, tribute, or congratulatory message in the Anniversary
+          Souvenir Book.
+        </p>
+
+        <p>
+          Use your ad to celebrate Asbury, honor a loved one, recognize a ministry,
+          promote your business, share an inspirational message, or congratulate the church
+          on this historic occasion.
+        </p>
+
+        <div class="deadline-box">
+          Last day to submit your ad: [Insert Deadline] — No exceptions.
+        </div>
+
+        <p>
+          Please complete the online submission form below. You will be able to select your
+          ad size, enter your message, upload photos or completed artwork, and pay securely online.
+          Your ad is not complete until payment has been received.
+        </p>
+
+        <div class="cta-center">
+          <a href="#submit-ad" class="primary-button">Purchase Your Ad Here</a>
+        </div>
+      </section>
+
+      <section class="section" id="ad-options">
+        <h3>Souvenir Book Ad Options</h3>
+
+        <div class="packages">
+
+          <div class="package-card">
+            <h4>Full Page Ad</h4>
+            <div class="package-price">$[Price]</div>
+            <p>Best for family tributes, business advertisements, ministry messages, or full-page congratulations.</p>
+          </div>
+
+          <div class="package-card">
+            <h4>Half Page Ad</h4>
+            <div class="package-price">$[Price]</div>
+            <p>A great option for personal messages, family greetings, business ads, or ministry recognition.</p>
+          </div>
+
+          <div class="package-card">
+            <h4>Quarter Page Ad</h4>
+            <div class="package-price">$[Price]</div>
+            <p>Perfect for shorter congratulatory messages, memorial notes, or recognition messages.</p>
+          </div>
+
+          <div class="package-card">
+            <h4>Patron Listing</h4>
+            <div class="package-price">$[Price]</div>
+            <p>Have your name, family name, or organization listed in support of the anniversary celebration.</p>
+          </div>
+
+          <div class="package-card">
+            <h4>Memorial / Honor Message</h4>
+            <div class="package-price">$[Price]</div>
+            <p>Submit a message in memory of or in honor of a loved one, ministry leader, or special person.</p>
+          </div>
+
+          <div class="package-card">
+            <h4>Business Advertisement</h4>
+            <div class="package-price">$[Price]</div>
+            <p>Promote your business while supporting Asbury United Methodist Church’s anniversary celebration.</p>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="section" id="instructions">
+        <h3>Artwork and Upload Instructions</h3>
+
+        <p>Please upload the highest-quality file available. Accepted files may include:</p>
+
+        <ul class="upload-list">
+          <li>Completed ad artwork</li>
+          <li>Photos</li>
+          <li>Business logos</li>
+          <li>PDF files</li>
+          <li>JPG or PNG image files</li>
+          <li>Word documents with ad wording</li>
+        </ul>
+
+        <p>
+          If you do not have a completed ad design, please provide your message and upload
+          any images or logos you would like included. The anniversary committee will contact
+          you if additional information is needed.
+        </p>
+      </section>
+
+      <section class="section">
+        <h3>Before You Submit</h3>
+
+        <div class="info-grid">
+          <div class="info-box">
+            <h4>Payment</h4>
+            <p>
+              Payment is required at the time of submission. The payment processor should be
+              connected directly to the church’s account so funds are deposited into the church’s
+              bank account.
+            </p>
+          </div>
+
+          <div class="info-box">
+            <h4>Ad Review</h4>
+            <p>
+              Submitted ads and uploaded files will be reviewed by the anniversary committee.
+              The committee may contact you if additional information or a higher-quality file is needed.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="submit-ad">
+        <h3>Submit Your Souvenir Book Ad</h3>
+
+        <p>
+          Complete the form below to submit your ad information, upload your file(s), and pay online.
+        </p>
+
+        <div class="form-section">
+          <div class="form-placeholder">
+            <strong>Form placeholder:</strong><br><br>
+            Insert the online form embed here. The form should collect:
+            <br><br>
+            Purchaser name, email, phone, ad package selection, dedication or ad wording,
+            uploaded photo/logo/artwork, permission acknowledgment, deadline acknowledgment,
+            and online payment.
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="questions">
+        <h3>Questions?</h3>
+
+        <p>
+          For questions about souvenir book ads, artwork, payment, or submission status, please contact:
+        </p>
+
+        <p>
+          <strong>[Committee Contact Name]</strong><br>
+          Email: <a href="mailto:[email address]">[email address]</a><br>
+          Phone: [phone number]
+        </p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Asbury United Methodist Church</p>
+    <p>926 11th St NW, Washington, DC 20001 | 202.628.0009</p>
+    <p>Our doors are always open to all</p>
+    <p class="footer-small">
+      © <span id="year"></span> Asbury United Methodist Church. All Rights Reserved.
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Ad Options | Asbury UMC Anniversary Souvenir Book</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="header-top">
+      <div class="logo-wrap">
+        <a href="https://www.asburyumcdc.org/">
+          <img src="images/asbury-logo.png" alt="Asbury United Methodist Church Logo" />
+        </a>
+      </div>
+
+      <!-- Buttons kept for later, hidden for now -->
+      <div class="header-actions disabled-actions">
+        <a href="#" class="header-button" aria-disabled="true">Give</a>
+        <a href="#" class="header-button" aria-disabled="true">Live Stream</a>
+      </div>
+    </div>
+
+    <nav class="site-nav" aria-label="Anniversary page navigation">
+        <a href="https://www.asburyumcdc.org/">Home</a>
+        <a href="index.html">Anniversary Ads</a>
+        <a href="ad-options.html" class="active-page" >Ad Options</a>
+        <a href="instructions.html">Instructions</a>
+        <a href="submit-ad.html">Submit Ad</a>
+        <a href="questions.html">Questions</a>
+    </nav>
+  </header>
+
+  <main class="page-wrap">
+
+    <section class="hero">
+      <h1>Souvenir Book Ad Options</h1>
+      <h2>Select the ad size or tribute option that best fits your message.</h2>
+
+      <p class="draft-note">
+        Draft page for review. Final pricing and payment setup will be confirmed before launch.
+      </p>
+    </section>
+
+    <div class="content">
+
+      <section class="section">
+        <h3>Available Ad Packages</h3>
+
+        <p>
+          Support Asbury United Methodist Church’s anniversary celebration by purchasing
+          an ad, tribute, business advertisement, memorial message, or patron listing in
+          the Anniversary Souvenir Book.
+        </p>
+
+        <div class="packages">
+
+          <div class="package-card">
+            <h4>Full Page Ad</h4>
+            <div class="package-price">$[Price]</div>
+            <p>
+              Best for family tributes, business advertisements, ministry messages,
+              or full-page congratulatory messages.
+            </p>
+          </div>
+
+          <div class="package-card">
+            <h4>Half Page Ad</h4>
+            <div class="package-price">$[Price]</div>
+            <p>
+              A great option for personal messages, family greetings,
+              business ads, or ministry recognition.
+            </p>
+          </div>
+
+          <div class="package-card">
+            <h4>Quarter Page Ad</h4>
+            <div class="package-price">$[Price]</div>
+            <p>
+              Perfect for shorter congratulatory messages, memorial notes,
+              or recognition messages.
+            </p>
+          </div>
+
+          <div class="package-card">
+            <h4>Patron Listing</h4>
+            <div class="package-price">$[Price]</div>
+            <p>
+              Have your name, family name, or organization listed in support
+              of the anniversary celebration.
+            </p>
+          </div>
+
+          <div class="package-card">
+            <h4>Memorial / Honor Message</h4>
+            <div class="package-price">$[Price]</div>
+            <p>
+              Submit a message in memory of or in honor of a loved one,
+              ministry leader, or special person.
+            </p>
+          </div>
+
+          <div class="package-card">
+            <h4>Business Advertisement</h4>
+            <div class="package-price">$[Price]</div>
+            <p>
+              Promote your business while supporting Asbury United Methodist
+              Church’s anniversary celebration.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="section">
+        <h3>What Can Be Included?</h3>
+
+        <div class="info-grid">
+          <div class="info-box">
+            <h4>Personal or Family Tribute</h4>
+            <p>
+              Congratulate Asbury, honor a loved one, recognize family members,
+              or share a special anniversary message.
+            </p>
+          </div>
+
+          <div class="info-box">
+            <h4>Business or Ministry Ad</h4>
+            <p>
+              Submit a business ad, ministry message, organization greeting,
+              logo, photo, or completed advertisement artwork.
+            </p>
+          </div>
+        </div>
+
+        <div class="cta-center">
+          <a href="submit-ad.html" class="primary-button">Submit Your Ad</a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Asbury United Methodist Church</p>
+    <p>926 11th St NW, Washington, DC 20001 | 202.628.0009</p>
+    <p>Our doors are always open to all</p>
+    <p class="footer-small">
+      © <span id="year"></span> Asbury United Methodist Church. All Rights Reserved.
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
