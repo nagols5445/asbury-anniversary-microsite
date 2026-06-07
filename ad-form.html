@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Ad Submission Form | Asbury UMC Anniversary Souvenir Book</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="header-top">
+      <div class="logo-wrap">
+        <a href="https://www.asburyumcdc.org/">
+          <img src="images/asbury-logo.png" alt="Asbury United Methodist Church Logo" />
+        </a>
+      </div>
+
+      <div class="header-actions disabled-actions">
+        <a href="#" class="header-button" aria-disabled="true">Give</a>
+        <a href="#" class="header-button" aria-disabled="true">Live Stream</a>
+      </div>
+    </div>
+
+    <nav class="site-nav" aria-label="Anniversary page navigation">
+      <a href="https://www.asburyumcdc.org/">Home</a>
+      <a href="index.html">Anniversary Ads</a>
+      <a href="ad-options.html">Ad Options</a>
+      <a href="instructions.html">Instructions</a>
+      <a href="submit-ad.html" class="active-page">Submit Ad</a>
+      <a href="questions.html">Questions</a>
+    </nav>
+  </header>
+
+  <main class="page-wrap">
+
+    <section class="hero">
+      <h1>Anniversary Souvenir Book Ad Submission Form</h1>
+      <h2>Complete each section to prepare your ad submission.</h2>
+
+      <p class="draft-note">
+        Draft form for review. Final submission storage, file upload handling, notifications, and payment processing will be connected after the payment approach is confirmed.
+      </p>
+    </section>
+
+    <div class="content">
+
+      <div class="form-card-shell">
+        <div id="form-progress" class="form-progress">Step 1 of 7</div>
+
+        <form id="anniversary-ad-form">
+
+          <!-- Card 1 -->
+          <section class="form-card active">
+            <h3>Contact Information</h3>
+            <p>Please provide the purchaser/contact information for this ad submission.</p>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="firstName">First Name *</label>
+                <input type="text" id="firstName" name="firstName" required>
+              </div>
+
+              <div class="form-field">
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" name="lastName" required>
+              </div>
+
+              <div class="form-field">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+
+              <div class="form-field">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" required>
+              </div>
+
+              <div class="form-field full-width">
+                <label for="address">Mailing Address</label>
+                <input type="text" id="address" name="address">
+              </div>
+
+              <div class="form-field">
+                <label for="city">City</label>
+                <input type="text" id="city" name="city">
+              </div>
+
+              <div class="form-field">
+                <label for="state">State</label>
+                <input type="text" id="state" name="state">
+              </div>
+
+              <div class="form-field">
+                <label for="zip">ZIP Code</label>
+                <input type="text" id="zip" name="zip">
+              </div>
+            </div>
+
+            <div class="form-navigation">
+              <button type="button" class="secondary-button prev-button" disabled>Previous</button>
+              <a href="submit-ad.html" class="exit-button">Exit</a>
+              <button type="button" class="primary-button next-button">Next</button>
+            </div>
+          </section>
+
+          <!-- Card 2 -->
+          <section class="form-card">
+            <h3>Ad Package Selection</h3>
+            <p>
+                Select the souvenir book ad size you would like to purchase.
+                Final pricing and availability will be confirmed by the committee.
+            </p>
+
+            <div class="radio-group">
+                <label>
+                <input type="radio" name="adPackage" value="Full Page Ad" required>
+                Full Page Ad — $[Price]
+                </label>
+
+                <label>
+                <input type="radio" name="adPackage" value="Half Page Ad">
+                Half Page Ad — $[Price]
+                </label>
+
+                <label>
+                <input type="radio" name="adPackage" value="Business Card Ad">
+                Business Card Ad — $[Price]
+                </label>
+
+                <label>
+                <input type="radio" name="adPackage" value="Inside Back Cover">
+                Inside Back Cover — $[Price]
+                </label>
+
+                <label>
+                <input type="radio" name="adPackage" value="Outside Back Cover">
+                Outside Back Cover — $[Price]
+                </label>
+
+                <label>
+                <input type="radio" name="adPackage" value="Patron Listing">
+                Patron Listing — $[Price]
+                </label>
+            </div>
+
+            <p class="field-note">
+                Note: Premium ad spaces, such as inside back cover or outside back cover, may be limited and available on a first-come, first-served basis.
+            </p>
+
+            <div class="form-navigation">
+                <button type="button" class="secondary-button prev-button">Previous</button>
+                <a href="submit-ad.html" class="exit-button">Exit</a>
+                <button type="button" class="primary-button next-button">Next</button>
+            </div>
+          </section>
+
+          <!-- Card 3 -->
+          <section class="form-card">
+            <h3>Ad / Tribute Category</h3>
+            <p>Select the category that best describes this ad submission.</p>
+
+            <div class="radio-group">
+                <label>
+                <input type="radio" name="submissionCategory" value="Personal Tribute" required>
+                Personal Tribute
+                </label>
+
+                <label>
+                <input type="radio" name="submissionCategory" value="Family Tribute">
+                Family Tribute
+                </label>
+
+                <label>
+                <input type="radio" name="submissionCategory" value="Business Advertisement">
+                Business Advertisement
+                </label>
+
+                <label>
+                <input type="radio" name="submissionCategory" value="Ministry / Church Group">
+                Ministry / Church Group
+                </label>
+
+                <label>
+                <input type="radio" name="submissionCategory" value="Organization">
+                Organization
+                </label>
+
+                <label>
+                <input type="radio" name="submissionCategory" value="Memorial / Honor Message">
+                Memorial / Honor Message
+                </label>
+
+                <label>
+                <input type="radio" name="submissionCategory" value="Patron Listing">
+                Patron Listing
+                </label>
+
+                <label>
+                <input type="radio" name="submissionCategory" value="Other">
+                Other
+                </label>
+            </div>
+
+            <div class="form-field conditional-other">
+                <label for="submissionCategoryOther">Please explain</label>
+                <input type="text" id="submissionCategoryOther" name="submissionCategoryOther">
+            </div>
+
+            <div class="form-navigation">
+                <button type="button" class="secondary-button prev-button">Previous</button>
+                <a href="submit-ad.html" class="exit-button">Exit</a>
+                <button type="button" class="primary-button next-button">Next</button>
+            </div>
+          </section>
+
+          <!-- Card 4 -->
+          <section class="form-card">
+            <h3>Ad Submission Type</h3>
+            <p>How would you like to submit your ad?</p>
+
+            <div class="radio-group">
+              <label>
+                <input type="radio" name="submissionType" value="completed-ad" required>
+                I am uploading a completed ad
+              </label>
+
+              <label>
+                <input type="radio" name="submissionType" value="committee-prep">
+                I need the committee to prepare the ad using my message and uploaded files
+              </label>
+
+              <label id="patron-only-option">
+                <input type="radio" name="submissionType" value="patron-only">
+                I am submitting a patron listing only
+              </label>
+
+            </div>
+
+            <div class="form-navigation">
+              <button type="button" class="secondary-button prev-button">Previous</button>
+              <a href="submit-ad.html" class="exit-button">Exit</a>
+              <button type="button" class="primary-button next-button">Next</button>
+            </div>
+          </section>
+
+          <!-- Card 5 -->
+          <section class="form-card">
+            <h3>Upload / Message Details</h3>
+
+            <div id="upload-section" class="conditional-section">
+              <p>
+                Upload your completed ad, photo, logo, or supporting file. Please upload the highest-quality file available.
+              </p>
+
+              <div class="form-field">
+                <label for="adFile">Upload File</label>
+                <input type="file" id="adFile" name="adFile" accept=".pdf,.jpg,.jpeg,.png,.doc,.docx">
+              </div>
+
+              <p class="field-note">
+                Recommended image size: at least 1200 pixels wide for smaller ads and 2400 pixels wide for full-page ads when possible.
+                Maximum file size will be confirmed before launch.
+              </p>
+            </div>
+
+            <div id="message-section" class="conditional-section">
+              <div class="form-field">
+                <label for="displayName">Name, family, business, ministry, or organization as it should appear</label>
+                <input type="text" id="displayName" name="displayName">
+              </div>
+
+              <div class="form-field">
+                <label for="adMessage">Message / Dedication / Ad Wording</label>
+                <textarea id="adMessage" name="adMessage" rows="6"></textarea>
+              </div>
+
+              <div class="form-field">
+                <label for="specialInstructions">Special Instructions</label>
+                <textarea id="specialInstructions" name="specialInstructions" rows="4"></textarea>
+              </div>
+            </div>
+
+            <div id="completed-ad-note" class="info-box">
+              <h4>Completed Ad Upload</h4>
+              <p>
+                Since you are uploading a completed ad, the message field is optional. Use the special instructions field only if there is something the committee should know.
+              </p>
+            </div>
+
+            <div class="form-navigation">
+              <button type="button" class="secondary-button prev-button">Previous</button>
+              <a href="submit-ad.html" class="exit-button">Exit</a>
+              <button type="button" class="primary-button next-button">Next</button>
+            </div>
+          </section>
+
+          <!-- Card 6 -->
+          <section class="form-card">
+            <h3>Acknowledgments</h3>
+            <p>Please review and confirm the following before continuing.</p>
+
+            <div class="checkbox-group">
+              <label>
+                <input type="checkbox" name="permissionAck" required>
+                I confirm that I have permission to submit the uploaded image, logo, or artwork.
+              </label>
+
+              <label>
+                <input type="checkbox" name="paymentAck" required>
+                I understand that my ad submission is not complete until payment is received.
+              </label>
+
+              <label>
+                <input type="checkbox" name="formatAck" required>
+                I understand that the committee may adjust formatting for print quality and layout.
+              </label>
+
+              <label>
+                <input type="checkbox" name="deadlineAck" required>
+                I understand that the submission deadline will be confirmed by the committee.
+              </label>
+            </div>
+
+            <div class="form-navigation">
+              <button type="button" class="secondary-button prev-button">Previous</button>
+              <a href="submit-ad.html" class="exit-button">Exit</a>
+              <button type="button" class="primary-button next-button">Next</button>
+            </div>
+          </section>
+
+          <!-- Card 7 -->
+          <section class="form-card">
+            <h3>Payment Placeholder / Final Review</h3>
+
+            <div class="info-box">
+              <h4>Payment Setup Pending</h4>
+              <p>
+                Payment processing will be finalized after confirming whether Asbury’s existing payment functionality can be used for anniversary ad payments.
+              </p>
+
+              <p>
+                In the final version, this step may connect to the church’s existing payment system, Stripe, Square, PayPal, or another approved payment workflow.
+              </p>
+            </div>
+
+            <div class="deadline-box">
+              Draft mode: This form is not currently saving submissions or processing payments.
+            </div>
+
+            <div class="form-navigation">
+              <button type="button" class="secondary-button prev-button">Previous</button>
+              <a href="submit-ad.html" class="exit-button">Exit</a>
+              <button type="submit" class="primary-button">Submit Draft</button>
+            </div>
+          </section>
+
+        </form>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Asbury United Methodist Church</p>
+    <p>926 11th St NW, Washington, DC 20001 | 202.628.0009</p>
+    <p>Our doors are always open to all</p>
+    <p class="footer-small">
+      © <span id="year"></span> Asbury United Methodist Church. All Rights Reserved.
+    </p>
+  </footer>
+
+  <script>
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const cards = document.querySelectorAll(".form-card");
+    const nextButtons = document.querySelectorAll(".next-button");
+    const prevButtons = document.querySelectorAll(".prev-button");
+    const progressText = document.getElementById("form-progress");
+    const form = document.getElementById("anniversary-ad-form");
+
+    let currentCard = 0;
+
+
+    function updatePatronOnlyOption() {
+    const selectedPackage = document.querySelector('input[name="adPackage"]:checked');
+    const patronOnlyOption = document.getElementById("patron-only-option");
+    const patronOnlyRadio = document.querySelector('input[name="submissionType"][value="patron-only"]');
+
+    if (!patronOnlyOption || !patronOnlyRadio) {
+        return;
+    }
+
+    const isPatronPackage = selectedPackage && selectedPackage.value === "Patron Listing";
+
+    if (isPatronPackage) {
+        patronOnlyOption.style.display = "block";
+    } else {
+        patronOnlyOption.style.display = "none";
+
+        if (patronOnlyRadio.checked) {
+        patronOnlyRadio.checked = false;
+        }
+      }
+    }
+
+    function showCard(index) {
+    cards.forEach((card, i) => {
+        card.classList.toggle("active", i === index);
+    });
+
+    if (progressText) {
+        progressText.textContent = `Step ${index + 1} of ${cards.length}`;
+    }
+
+    updatePatronOnlyOption();
+    updateConditionalSections();
+    }
+
+    function validateCurrentCard() {
+        const currentFields = cards[currentCard].querySelectorAll("input, select, textarea");
+
+        for (const field of currentFields) {
+        if (field.offsetParent !== null && !field.checkValidity()) {
+            field.reportValidity();
+            return false;
+        }
+        }
+
+        return true;
+    }
+
+    nextButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+        if (!validateCurrentCard()) {
+            return;
+        }
+
+        if (currentCard < cards.length - 1) {
+            currentCard++;
+            showCard(currentCard);
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+        });
+    });
+
+    prevButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+        if (currentCard > 0) {
+            currentCard--;
+            showCard(currentCard);
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+        });
+    });
+
+    function getSelectedSubmissionType() {
+        const selected = document.querySelector('input[name="submissionType"]:checked');
+        return selected ? selected.value : "";
+    }
+
+    function updateConditionalSections() {
+        const submissionType = getSelectedSubmissionType();
+
+        const uploadSection = document.getElementById("upload-section");
+        const messageSection = document.getElementById("message-section");
+        const completedAdNote = document.getElementById("completed-ad-note");
+
+        if (!uploadSection || !messageSection || !completedAdNote) {
+        return;
+        }
+
+        uploadSection.style.display = "none";
+        messageSection.style.display = "none";
+        completedAdNote.style.display = "none";
+
+        if (submissionType === "completed-ad") {
+        uploadSection.style.display = "block";
+        completedAdNote.style.display = "block";
+        }
+
+        if (submissionType === "committee-prep") {
+        uploadSection.style.display = "block";
+        messageSection.style.display = "block";
+        }
+
+        if (submissionType === "patron-only") {
+        messageSection.style.display = "block";
+        }
+    }
+
+    document.querySelectorAll('input[name="submissionType"]').forEach((input) => {
+        input.addEventListener("change", updateConditionalSections);
+    });
+
+    document.querySelectorAll('input[name="submissionCategory"]').forEach((input) => {
+        input.addEventListener("change", () => {
+        const otherField = document.querySelector(".conditional-other");
+        const selected = document.querySelector('input[name="submissionCategory"]:checked');
+
+        if (!otherField) {
+            return;
+        }
+
+        if (selected && selected.value === "Other") {
+            otherField.style.display = "block";
+        } else {
+            otherField.style.display = "none";
+        }
+        });
+    });
+
+    const conditionalOther = document.querySelector(".conditional-other");
+
+    if (conditionalOther) {
+        conditionalOther.style.display = "none";
+    }
+
+    form.addEventListener("submit", (event) => {
+        event.preventDefault();
+
+        if (!validateCurrentCard()) {
+        return;
+        }
+
+        alert("Draft submission captured for review. Final saving, notifications, uploads, and payment processing will be connected later.");
+    });
+
+    showCard(currentCard);
+
+  </script>
+
+</body>
+</html>

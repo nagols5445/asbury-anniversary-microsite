@@ -330,6 +330,8 @@ a {
 
 /* Mobile */
 
+/* Mobile */
+
 @media screen and (max-width: 900px) {
   .header-top {
     padding: 20px;
@@ -377,4 +379,168 @@ a {
   .content {
     padding: 30px 22px 44px;
   }
+}
+
+/* Custom Card Form */
+
+.form-card-shell {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.form-progress {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #555555;
+  text-align: center;
+  font-weight: 700;
+}
+
+.form-card {
+  display: none !important;
+  background: #ffffff;
+  border: 1px solid #dddddd;
+  padding: 28px;
+  margin-top: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.form-card.active {
+  display: block !important;
+}
+
+.form-card h3 {
+  margin-top: 0;
+  color: var(--asbury-purple);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.form-field {
+  margin-bottom: 18px;
+}
+
+.form-field.full-width {
+  grid-column: 1 / -1;
+}
+
+.form-field label,
+.radio-group label,
+.checkbox-group label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.form-field input,
+.form-field textarea,
+.form-field select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cccccc;
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.radio-group,
+.checkbox-group {
+  display: grid;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.radio-group label,
+.checkbox-group label {
+  background: #f7f7f7;
+  border: 1px solid #dddddd;
+  padding: 14px;
+  font-weight: 600;
+}
+
+.radio-group input,
+.checkbox-group input {
+  margin-right: 10px;
+}
+
+.field-note {
+  font-size: 14px;
+  color: #555555;
+  background: #f7f7f7;
+  border-left: 5px solid var(--asbury-gold);
+  padding: 12px 14px;
+}
+
+.conditional-section {
+  margin-bottom: 22px;
+}
+
+.form-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 28px;
+  border-top: 1px solid #e5e5e5;
+  padding-top: 20px;
+}
+
+.secondary-button,
+.exit-button {
+  display: inline-block;
+  padding: 13px 22px;
+  border: 1px solid #cccccc;
+  background: #ffffff;
+  color: #222222 !important;
+  text-decoration: none;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+}
+
+.secondary-button:hover,
+.exit-button:hover {
+  background: #f4f4f4;
+}
+
+.secondary-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Mobile Card Form */
+
+@media screen and (max-width: 900px) {
+  .form-card-shell {
+    max-width: 100%;
+  }
+
+  .form-card {
+    padding: 22px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-navigation {
+    flex-direction: column;
+  }
+
+  .form-navigation .primary-button,
+  .form-navigation .secondary-button,
+  .form-navigation .exit-button {
+    width: 100%;
+    text-align: center;
+  }
+}
+.premium-ad-note {
+  max-width: 760px;
+  margin: 24px auto 0;
+  text-align: center;
 }
